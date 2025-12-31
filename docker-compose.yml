@@ -1,0 +1,10 @@
+services:
+  spark:
+    image: ankitmahto12/shopping-assistant
+    container_name: shopping-assistant-app
+    ports:
+      - "8080:8080"
+    environment:
+      - GEMINI_KEY=${GEMINI_KEY}
+      - GEMINI_URL=${GEMINI_URL}
+    restart: unless-stopped
